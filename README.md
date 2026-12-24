@@ -15,7 +15,7 @@
 </p>
 
 <a href="https://github.com/heamvisal">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;pause=1200&amp;color=00C2FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=50&amp;lines=Data+Science+%26+Data+Analysis;Aspiring+Data+Scientist;Building+Smart+IoT+%26+Embedded+Systems;Turning+Data+into+Real-World+Solutions" alt="Animated typing introduction">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;pause=1200&amp;color=00C2FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=50&amp;lines=Data+Science;Aspiring+Data+Scientist;Building+Smart+IoT+%26+Embedded+Systems;Turning+Data+into+Real-World+Solutions" alt="Animated typing introduction">
 </a>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=heamvisal&color=0c827c&style=flat-square&label=PROFILE+VIEWS)
